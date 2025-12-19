@@ -1,6 +1,6 @@
 # STDP-based Spiking Deep Convolutional Neural Networks
 
-This repository is a reimplementation of the paper [STDP-based Spiking Deep Convolutional Neural Networks for Object Recognition](https://https://arxiv.org/abs/1611.01421) by Kheradpisheh et al (2017) using PyTorch.
+This repository is a reimplementation of the paper [STDP-based Spiking Deep Convolutional Neural Networks for Object Recognition](https://arxiv.org/abs/1611.01421) by Kheradpisheh et al (2017) using PyTorch.
 
 The code is based on the original implementation in [SpykeTorch](https://github.com/miladmozafari/SpykeTorch), but has been simplified and streamlined for ease of use and readability. The main goal of this reimplementation is to provide a more focused and accessible implementation of the STDP-based spiking deep convolutional neural network architecture described in the paper.
 ## Getting Started
